@@ -1,0 +1,9 @@
+My Contributions:
+
+- Project design and architecture
+- Implementation of core finance management functions (finance.c)
+- Transaction data structure design (transaction.c)
+- File I/O operations for data persistence (file_io.c)
+- Main program logic and user interface (main.c)
+- Makefile creation and build configuration
+- Documentation and README
